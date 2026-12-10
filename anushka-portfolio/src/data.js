@@ -46,7 +46,7 @@ export const work = {
         "Seller portal with JWT auth, Cloudinary image uploads, stock toggles, and order updates",
       ],
       githubUrl: "https://github.com/anushkalimbachiya/greencart",
-      liveUrl: "https://greencart-anushka31.vercel.app",
+      liveUrl: "https://green-cart-anushka30.vercel.app/",
     },
     {
       name: "Horolog Watch Finder",
@@ -63,11 +63,11 @@ export const work = {
     {
       name: "Employee Leave Management System (ELMS)",
       desc: "Full-stack role-based leave management platform enabling employees to submit and track leave requests while managers review, approve, or reject team applications.",
-      tech: ["React", "Vite", "Django", "Django REST Framework", "PostgreSQL", "SimpleJWT", "Swagger"],
+      tech: ["React", "Vite", "React Router", "Axios", "Django", "Django REST Framework", "PostgreSQL", "SimpleJWT", "Swagger", "Docker"],
       features: [
-        "Role-based JWT authentication for Employees, Managers, and Django Admin",
-        "Employee dashboard to view 20-day annual balance, apply for leave, and track history",
-        "Manager approval workflow for team requests with interactive Swagger API documentation",
+        "Role-based JWT auth (SimpleJWT) with Axios auto-refresh, protected routes, and Employee/Manager accounts",
+        "Employee dashboard tracking 20-day annual balance, leave history, cancellations, and date/overlap validation",
+        "Manager team dashboard with search/status filters, approve/reject decisions, Swagger API docs, and Docker",
       ],
       githubUrl: "https://github.com/anushkalimbachiya/employee-leave-management-system",
       liveUrl: "https://employee-leave-management-system-eight.vercel.app",

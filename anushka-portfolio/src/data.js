@@ -46,7 +46,7 @@ export const work = {
         "Seller portal with JWT auth, Cloudinary image uploads, stock toggles, and order updates",
       ],
       githubUrl: "https://github.com/anushkalimbachiya/greencart",
-      liveUrl: "https://green-cart-anushka30.vercel.app/",
+      liveUrl: "https://greencart-rho-seven.vercel.app/",
     },
     {
       name: "Horolog Watch Finder",
